@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>Victoria & Raphaël · 7 Avril 2027</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{--peach:#F2B392;--peach-d:#D98E65;--lav:#B7A3D9;--lav-l:#EFE9F8;--peach-l:#FDEEE4;--cream:#FCF9F6;--deep:#4A3A6B;--ink:#3B2F4F;--mid:#7B6E8E}
@@ -14,8 +14,6 @@ svg.sp{display:none}
 @keyframes fu{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 @keyframes flt{50%{transform:translateY(-12px)}}
 @keyframes hf{to{opacity:1}}
-.petal{position:fixed;top:-30px;border-radius:50% 10% 50% 10%;pointer-events:none;z-index:49;opacity:0;animation:fall var(--d) linear var(--w) infinite}
-@keyframes fall{0%{opacity:0;transform:translateY(0) rotate(0)}10%{opacity:.7}90%{opacity:.2}100%{opacity:0;transform:translateY(108vh) translateX(var(--x)) rotate(540deg)}}
 .sg{position:absolute;pointer-events:none;color:var(--lav);opacity:.7;width:110px;height:260px}
 
 /* INTRO */
@@ -133,13 +131,71 @@ footer img{width:110px;margin-bottom:.6rem}
 .fd{font-size:9px;letter-spacing:.45em;padding-left:.45em;color:var(--lav);text-transform:uppercase;margin-top:.6rem}
 .rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s}.rv.v{opacity:1;transform:none}
 #mp{position:fixed;bottom:22px;right:20px;z-index:200;width:46px;height:46px;border-radius:50%;border:1px solid var(--lav);background:rgba(255,255,255,.9);font-size:20px;cursor:pointer;display:none;box-shadow:0 6px 20px rgba(106,85,144,.25)}
+
+/* ═══ VERSION CLAIRE · lumière chaude ═══ */
+:root{--lilas:#9B7CC6;--or:#B9774A;--nuit:#fff;--ivoire:#4A3A6B;--doux:#7B6E8E}
+.nm,.nm span,.cn,.cn span,.fn{color:var(--lilas)}
+.nm i,.cn i,.fn em,.st em,.par .and{color:var(--peach-d)}
+.par span{color:var(--lilas);filter:none}
+.hv,.eb,.hc .bs,.cd small,.tl .t{color:var(--or)}
+.hero{background:linear-gradient(180deg,#EAE1F6 0%,#F6EAF0 38%,#FDE9DA 72%,#F9D2B2 100%)}
+.star{background:#fff;box-shadow:0 0 8px 2px rgba(255,196,120,.8)}
+.cd div{border-radius:40px 40px 8px 8px;box-shadow:inset 0 -18px 28px -12px rgba(242,179,146,.5)}
+#mairie{background:radial-gradient(ellipse at 50% 0%,rgba(255,198,140,.3),transparent 55%),var(--lav-l)}
+#lieu{background:radial-gradient(ellipse at 50% 100%,rgba(255,198,140,.35),transparent 55%),var(--cream)}
+.vc{background:linear-gradient(180deg,#FFFDFB,#FDF1E8);border:1px solid rgba(185,119,74,.45);border-radius:180px 180px 14px 14px;padding:4.6rem 1.6rem 2.2rem;box-shadow:0 14px 44px rgba(217,142,101,.22)}
+.vc::before{content:'';position:absolute;inset:8px;border:1px solid rgba(185,119,74,.25);border-radius:172px 172px 9px 9px;pointer-events:none}
+.vc::after{content:'✦';position:absolute;top:24px;left:0;right:0;color:var(--or);font-size:16px}
+.vl{color:var(--or)}.vn{color:var(--deep)}.va{color:var(--ink)}
+.ab{position:relative;z-index:1}.ba{border-radius:30px}
+.ba.m{border-color:rgba(74,58,107,.35);color:var(--deep)}
+#rsvp{background:radial-gradient(ellipse at 50% 0%,rgba(255,198,140,.35),transparent 45%),linear-gradient(180deg,#FDEEE4,#EFE9F8);color:var(--ink)}
+#rsvp .eb,.fl,.num button{color:var(--or)}#rsvp .st{color:var(--ink)}#rsvp .st em{color:var(--peach-d)}
+.dl,#ok p{color:var(--mid)}#ok b{color:var(--deep)}
+.fi,.ft{color:var(--ink);border-color:rgba(74,58,107,.3)}
+.fi::placeholder,.ft::placeholder{color:rgba(74,58,107,.45)}
+.ft{border-radius:12px;background:rgba(255,255,255,.6)}
+.send{background:var(--peach);color:var(--ink);border-radius:40px}
+.send:hover{background:#EDA27C}
+footer{background:var(--lav-l)}.fd{color:var(--or)}
+.i-btn{border-radius:40px;overflow:hidden}
+/* lanternes et bougies */
+.lanternes{position:absolute;top:0;left:0;right:0;height:240px;pointer-events:none;z-index:3}
+.lan{position:absolute;top:0;transform-origin:top center;animation:bal 6s ease-in-out infinite alternate;filter:drop-shadow(0 0 16px rgba(255,175,80,.75))}
+@keyframes bal{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+.bougies{display:flex;justify-content:center;align-items:flex-end;gap:18px;height:74px;margin-top:2.4rem}
+.bg1{position:relative;width:12px;border-radius:3px;background:linear-gradient(#FFFDF8,#E9C3A6)}
+.bg1::before{content:'';position:absolute;left:2px;bottom:calc(100% + 3px);width:8px;height:16px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:radial-gradient(ellipse at 50% 70%,#FFF6D0,#FFB347 60%,#E8702A);box-shadow:0 0 18px 7px rgba(255,160,60,.45);animation:fl 1.6s ease-in-out infinite alternate;transform-origin:bottom}
+.bg1:nth-child(even)::before{animation-delay:.7s}
+@keyframes fl{from{transform:scale(1) rotate(-2deg)}to{transform:scale(.88,1.1) rotate(3deg)}}
+@media (prefers-reduced-motion:reduce){.lan,.bg1::before{animation:none}}
+.hero .hc{padding-top:6.5rem}
+.arc{display:block;width:100%;max-width:430px;height:auto;margin:0 auto .6rem;overflow:visible}
+.arc text{font-family:'Frank Ruhl Libre','Times New Roman',serif;font-size:25px;fill:var(--or);text-anchor:middle;direction:rtl}
+.ev{border:1px solid rgba(233,189,127,.4);border-radius:18px;padding:18px 16px;margin-bottom:14px;background:rgba(255,255,255,.65)}
+.ev-t{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--ivoire);margin-bottom:12px}
+.ev-t small{display:block;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--doux);margin-top:2px}
+.ouinon{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ouinon input{position:absolute;opacity:0;width:1px;height:1px}
+.ouinon label{padding:12px;border:1px solid rgba(74,58,107,.3);border-radius:30px;cursor:pointer;font-size:14px;letter-spacing:.15em}
+.ouinon input:checked+label{background:var(--peach);border-color:var(--peach);color:var(--ink);font-weight:500}
+.ouinon input:focus-visible+label{outline:2px solid var(--lilas);outline-offset:2px}
+.ev-nb{display:none;align-items:center;justify-content:space-between;margin-top:12px;font-size:12px;color:var(--doux)}
 </style>
 </head>
 <body>
 <svg class="sp"><defs><symbol id="lv" viewBox="0 0 60 400"><path d="M30 400C30 280 32 120 30 6" stroke="#A8A27A" stroke-width="1.4" fill="none"/><g fill="currentColor"><ellipse cx="24" cy="30" rx="3.5" ry="7" transform="rotate(-25 24 30)"/><ellipse cx="36" cy="30" rx="3.5" ry="7" transform="rotate(25 36 30)"/><ellipse cx="23" cy="60" rx="3.5" ry="7" transform="rotate(-28 23 60)"/><ellipse cx="37" cy="60" rx="3.5" ry="7" transform="rotate(28 37 60)"/><ellipse cx="22" cy="90" rx="3.5" ry="7" transform="rotate(-30 22 90)"/><ellipse cx="38" cy="90" rx="3.5" ry="7" transform="rotate(30 38 90)"/><ellipse cx="22" cy="120" rx="3.5" ry="7" transform="rotate(-30 22 120)"/><ellipse cx="38" cy="120" rx="3.5" ry="7" transform="rotate(30 38 120)"/></g><g fill="#A8A27A" opacity=".7"><ellipse cx="16" cy="180" rx="12" ry="4" transform="rotate(-35 16 180)"/><ellipse cx="44" cy="230" rx="12" ry="4" transform="rotate(35 44 230)"/><ellipse cx="16" cy="290" rx="12" ry="4" transform="rotate(-35 16 290)"/><ellipse cx="44" cy="340" rx="12" ry="4" transform="rotate(35 44 340)"/></g></symbol></defs></svg>
-<div id="pet"></div>
 
+<svg class="sp"><defs><symbol id="lan" viewBox="0 0 40 160">
+<path d="M20 0V82" stroke="#E9BD7F" stroke-width="1" fill="none"/>
+<circle cx="20" cy="85" r="3" fill="none" stroke="#E9BD7F"/>
+<path d="M20 88C20 96 8 96 8 104H32C32 96 20 96 20 88Z" fill="#E9BD7F"/>
+<path d="M8 104L3 120L10 142H30L37 120L32 104Z" fill="#FFB457" fill-opacity=".8" stroke="#E9BD7F" stroke-width="1.4"/>
+<path d="M14 104L11 120L16 142M26 104L29 120L24 142M3 120H37" stroke="#7A4A2E" stroke-width=".9" fill="none"/>
+<path d="M12 142H28L24 148H16ZM20 148V158" stroke="#E9BD7F" stroke-width="1.4" fill="#E9BD7F"/>
+</symbol></defs></svg>
 <div id="intro">
+  <div class="lanternes" aria-hidden="true"><svg class="lan" width="38" height="152" style="left:4%;margin-top:-30px;animation-delay:-0s"><use href="#lan"/></svg><svg class="lan" width="26" height="104" style="left:17%;margin-top:-52px;animation-delay:-2s"><use href="#lan"/></svg><svg class="lan" width="26" height="104" style="right:17%;margin-top:-44px;animation-delay:-4s"><use href="#lan"/></svg><svg class="lan" width="38" height="152" style="right:4%;margin-top:-18px;animation-delay:-1s"><use href="#lan"/></svg></div>
   <svg class="sg" style="left:-14px;top:-24px;transform:rotate(28deg)"><use href="#lv"/></svg>
   <svg class="sg" style="right:-14px;bottom:-24px;transform:rotate(208deg);color:var(--peach)"><use href="#lv"/></svg>
   <p class="i-label">Save the Date</p>
@@ -151,6 +207,7 @@ footer img{width:110px;margin-bottom:.6rem}
 <div id="main">
 <section class="hero">
   <div id="stars"></div>
+  <div class="lanternes" aria-hidden="true"><svg class="lan" width="38" height="152" style="left:4%;margin-top:-30px;animation-delay:-0s"><use href="#lan"/></svg><svg class="lan" width="26" height="104" style="left:17%;margin-top:-52px;animation-delay:-2s"><use href="#lan"/></svg><svg class="lan" width="26" height="104" style="right:17%;margin-top:-44px;animation-delay:-4s"><use href="#lan"/></svg><svg class="lan" width="38" height="152" style="right:4%;margin-top:-18px;animation-delay:-1s"><use href="#lan"/></svg></div>
   <div class="sun"></div><div class="halo"></div>
   <svg class="sg" style="left:-18px;top:14%;transform:rotate(16deg)"><use href="#lv"/></svg>
   <svg class="sg" style="right:-18px;top:14%;transform:scaleX(-1) rotate(16deg);color:var(--peach)"><use href="#lv"/></svg>
@@ -199,7 +256,7 @@ footer img{width:110px;margin-bottom:.6rem}
   <div class="in">
     <span class="eb rv">— La Houppa —</span>
     <div class="sd rv"><i></i><b></b><i></i></div>
-    <p class="hv rv">קוֹל שָׂשׂוֹן וְקוֹל שִׂמְחָה<br>קוֹל חָתָן וְקוֹל כַּלָּה</p>
+    <svg class="arc rv" id="arc" viewBox="0 0 360 122" role="img" aria-label="קול ששון וקול שמחה, קול חתן וקול כלה"></svg>
     <p class="vt rv">La voix de la joie et l'allégresse<br>La voix du fiancé et de la fiancée</p>
     <div class="rv">
       <p class="fi-t">Avec la grâce de Hachem,</p>
@@ -212,6 +269,7 @@ footer img{width:110px;margin-bottom:.6rem}
     <p class="cl rv">et vous invitent à les rejoindre<br>pour célébrer leur union le<b>Mercredi 7 Avril 2027</b></p>
     <div class="sd rv" style="margin-top:3rem"><i></i><b></b><i></i></div>
     <p class="pn rv">Une pensée pour nos grands-parents bien-aimés —<br>Marie-Reine Myriam Benhaïm &amp; Elie Elio Bellaiche <b>z"l</b></p>
+    <div class="bougies" aria-hidden="true"><i class="bg1" style="height:26px"></i><i class="bg1" style="height:40px"></i><i class="bg1" style="height:52px"></i><i class="bg1" style="height:34px"></i><i class="bg1" style="height:22px"></i></div>
   </div>
 </section>
 
@@ -246,15 +304,32 @@ footer img{width:110px;margin-bottom:.6rem}
     <div id="form" class="rv">
       <div class="fg"><label class="fl">Prénom</label><input class="fi" id="prenom" placeholder="Prénom"></div>
       <div class="fg"><label class="fl">Nom</label><input class="fi" id="nom" placeholder="Nom"></div>
-      <div class="fg"><label class="fl">Je serai présent(e) à</label>
-        <div class="pills">
-          <div><input type="checkbox" id="e1" onchange="ck()"><label for="e1">La Mairie · 1er avril</label></div>
-          <div><input type="checkbox" id="e2" onchange="ck()"><label for="e2">Le Henné · 1er avril</label></div>
-          <div><input type="checkbox" id="e3" onchange="ck()"><label for="e3">La Houppa &amp; la Soirée · 7 avril</label></div>
-          <div><input type="checkbox" id="e0" onchange="no()"><label for="e0">Je ne pourrai pas venir</label></div>
+      <div class="fg">
+        <div class="ev" role="radiogroup" aria-label="Présent à la Mairie">
+          <p class="ev-t">Présent à la Mairie<small>Jeudi 1er avril</small></p>
+          <div class="ouinon">
+            <input type="radio" name="mairie" id="mairie-o" value="oui" onchange="maj('mairie')"><label for="mairie-o">Oui</label>
+            <input type="radio" name="mairie" id="mairie-n" value="non" onchange="maj('mairie')"><label for="mairie-n">Non</label>
+          </div>
+          <div class="ev-nb" id="mairie-w"><span>Nombre de personnes</span><div class="num"><button type="button" aria-label="Moins" onclick="chg('mairie',-1)">−</button><span id="mairie-c">1</span><button type="button" aria-label="Plus" onclick="chg('mairie',1)">+</button></div></div>
+        </div>
+        <div class="ev" role="radiogroup" aria-label="Présent au Henné">
+          <p class="ev-t">Présent au Henné<small>Jeudi 1er avril</small></p>
+          <div class="ouinon">
+            <input type="radio" name="henne" id="henne-o" value="oui" onchange="maj('henne')"><label for="henne-o">Oui</label>
+            <input type="radio" name="henne" id="henne-n" value="non" onchange="maj('henne')"><label for="henne-n">Non</label>
+          </div>
+          <div class="ev-nb" id="henne-w"><span>Nombre de personnes</span><div class="num"><button type="button" aria-label="Moins" onclick="chg('henne',-1)">−</button><span id="henne-c">1</span><button type="button" aria-label="Plus" onclick="chg('henne',1)">+</button></div></div>
+        </div>
+        <div class="ev" role="radiogroup" aria-label="Présent à la Houppa &amp; Soirée">
+          <p class="ev-t">Présent à la Houppa &amp; Soirée<small>Mercredi 7 avril</small></p>
+          <div class="ouinon">
+            <input type="radio" name="houppa" id="houppa-o" value="oui" onchange="maj('houppa')"><label for="houppa-o">Oui</label>
+            <input type="radio" name="houppa" id="houppa-n" value="non" onchange="maj('houppa')"><label for="houppa-n">Non</label>
+          </div>
+          <div class="ev-nb" id="houppa-w"><span>Nombre de personnes</span><div class="num"><button type="button" aria-label="Moins" onclick="chg('houppa',-1)">−</button><span id="houppa-c">1</span><button type="button" aria-label="Plus" onclick="chg('houppa',1)">+</button></div></div>
         </div>
       </div>
-      <div class="fg" id="nbw"><label class="fl">Nombre de personnes</label><div class="num"><button type="button" onclick="chg(-1)">−</button><span id="n">1</span><button type="button" onclick="chg(1)">+</button></div></div>
       <div class="fg"><label class="fl">Un mot pour les mariés</label><textarea class="ft" id="msg" placeholder="Toutes nos félicitations…"></textarea></div>
       <button class="send" id="send" onclick="rsvp()">Envoyer ma réponse</button>
     </div>
@@ -268,7 +343,7 @@ footer img{width:110px;margin-bottom:.6rem}
   <p class="fd">1 &amp; 7 Avril 2027 · Le Raincy · Paris</p>
 </footer>
 <button id="mp" onclick="tm()">🎵</button>
-<audio id="bg" loop><source src="musique.mp3" type="audio/mpeg"></audio>
+<audio id="bg" loop><source src="musique123.mp3" type="audio/mpeg"></audio>
 </div>
 
 <script>
@@ -276,8 +351,6 @@ const SCRIPT_URL=''; // ← colle ici l'URL Google Apps Script
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 window.addEventListener('load',()=>window.scrollTo(0,0));
 const $=id=>document.getElementById(id);
-const cs=['rgba(183,163,217,.6)','rgba(242,179,146,.6)','rgba(239,233,248,.9)','rgba(253,238,228,.9)'];
-for(let i=0;i<18;i++){const p=document.createElement('div');p.className='petal';const s=Math.random()*7+6;p.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s*1.5}px;background:${cs[i%4]};--d:${Math.random()*6+8}s;--w:${Math.random()*10}s;--x:${(Math.random()-.5)*90}px`;$('pet').appendChild(p)}
 for(let i=0;i<40;i++){const s=document.createElement('div');s.className='star';s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*55}%;--d:${Math.random()*3+2}s;animation-delay:${Math.random()*4}s`;$('stars').appendChild(s)}
 let pl=false;const au=$('bg');
 function enter(){window.scrollTo(0,0);$('intro').classList.add('up');$('main').classList.add('on');setTimeout(()=>$('intro').style.display='none',1150);au.volume=.4;au.play().then(()=>{pl=true;$('mp').style.display='block'}).catch(()=>{$('mp').style.display='block';$('mp').textContent='🔇'})}
@@ -285,21 +358,35 @@ function tm(){if(au.paused){au.play();pl=true;$('mp').textContent='🎵'}else{au
 const T=new Date('2027-04-07T17:00:00');
 function tick(){let d=Math.max(0,T-new Date());const p=n=>String(Math.floor(n)).padStart(2,'0');$('cd-d').textContent=p(d/864e5);$('cd-h').textContent=p(d%864e5/36e5);$('cd-m').textContent=p(d%36e5/6e4);$('cd-s').textContent=p(d%6e4/1e3)}
 tick();setInterval(tick,1000);
-let nb=1;function chg(x){nb=Math.max(1,Math.min(20,nb+x));$('n').textContent=nb}
-function ck(){if(['e1','e2','e3'].some(i=>$(i).checked)){$('e0').checked=false;$('nbw').style.display='block'}}
-function no(){if($('e0').checked){['e1','e2','e3'].forEach(i=>$(i).checked=false);$('nbw').style.display='none'}else $('nbw').style.display='block'}
+const EVS=['mairie','henne','houppa'],NB={mairie:1,henne:1,houppa:1};
+const rep=k=>document.querySelector('input[name="'+k+'"]:checked')?.value;
+function maj(k){$(k+'-w').style.display=rep(k)==='oui'?'flex':'none'}
+function chg(k,x){NB[k]=Math.max(1,Math.min(20,NB[k]+x));$(k+'-c').textContent=NB[k]}
 const EV=[['Mariage civil – Victoria & Raphaël','20270401T153000','20270401T163000','Mairie du Raincy, 121 avenue de la Résistance, 93340 Le Raincy'],['Houppa – Victoria & Raphaël','20270407T170000','20270407T235900','Pavillon Gravelle, 2 route du Pesage, 75012 Paris']];
 function ics(i){const e=EV[i];const t=['BEGIN:VCALENDAR','VERSION:2.0','BEGIN:VEVENT','UID:vr-'+i+'@mariage','DTSTAMP:20261019T000000Z','DTSTART;TZID=Europe/Paris:'+e[1],'DTEND;TZID=Europe/Paris:'+e[2],'SUMMARY:💍 '+e[0],'LOCATION:'+e[3].replace(/,/g,'\\,'),'END:VEVENT','END:VCALENDAR'].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/calendar'}));a.download='mariage-vr-'+(i+1)+'.ics';a.click()}
 async function rsvp(){
   const nom=$('nom').value.trim(),prenom=$('prenom').value.trim();
   if(!nom||!prenom){alert('Merci de renseigner votre nom et prénom.');return}
-  const ev=[['Mairie','e1'],['Henné','e2'],['Houppa','e3']].filter(x=>$(x[1]).checked).map(x=>x[0]);
-  if(!ev.length&&!$('e0').checked){alert("Merci d'indiquer votre présence.");return}
+  if(EVS.some(k=>!rep(k))){alert('Merci de répondre Oui ou Non pour chaque événement.');return}
   $('send').disabled=true;$('send').textContent='Envoi en cours…';
-  const q=new URLSearchParams({nom,prenom,presence:ev.length?ev.join(' + '):'Non',personnes:ev.length?nb:0,message:$('msg').value.trim(),timestamp:new Date().toLocaleString('fr-FR')});
+  const val=k=>rep(k)==='oui'?'Oui ('+NB[k]+')':'Non';
+  const q=new URLSearchParams({nom,prenom,mairie:val('mairie'),henne:val('henne'),houppa:val('houppa'),message:$('msg').value.trim(),timestamp:new Date().toLocaleString('fr-FR')});
   try{if(SCRIPT_URL)await fetch(SCRIPT_URL+'?'+q,{method:'GET',mode:'no-cors'})}catch(e){}
   $('form').style.display='none';$('ok').style.display='block';
 }
+function arc(){
+  const svg=$('arc'),NS='http://www.w3.org/2000/svg';svg.textContent='';
+  [['קוֹל שָׂשׂוֹן וְקוֹל שִׂמְחָה',230],['קוֹל חָתָן וְקוֹל כַּלָּה',192]].forEach(([phrase,R])=>{
+    const L=phrase.match(/[^\u0591-\u05C7][\u0591-\u05C7]*/g).map(c=>{
+      const t=document.createElementNS(NS,'text');t.textContent=c;svg.appendChild(t);
+      return{t,w:c===' '?9:(t.getComputedTextLength()||12)+.6}});
+    let x=L.reduce((a,l)=>a+l.w,0)/2; /* l'hébreu se lit de droite à gauche */
+    L.forEach(l=>{const a=(x-l.w/2)/R;x-=l.w;
+      l.t.setAttribute('transform',`translate(${180+R*Math.sin(a)} ${40+230-R*Math.cos(a)}) rotate(${a*180/Math.PI})`)});
+  });
+}
+arc();
+if(document.fonts){document.fonts.load("25px 'Frank Ruhl Libre'",'קול').then(arc,arc);document.fonts.ready.then(arc)}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 </script>
