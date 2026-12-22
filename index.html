@@ -222,6 +222,20 @@ footer img{width:140px;padding:8px;border-radius:50%;background:radial-gradient(
 .vc{box-shadow:0 0 0 6px rgba(217,194,236,.65),0 18px 50px rgba(124,88,170,.28)}
 .fd{color:#5A3D80}
 .cn .he{font-family:'Frank Ruhl Libre','Times New Roman',serif;font-style:normal;font-size:clamp(22px,6.5vw,28px);color:var(--or);direction:rtl;line-height:1.5;margin-top:.2rem}
+
+/* ═══ Retouches Victoria : horaires plus grands et gras, familles en deux colonnes ═══ */
+.tl .t{font-size:62px;font-weight:600}
+.tl .t.et{font-size:34px}
+.tl .e{font-size:17px;font-weight:500;letter-spacing:.3em;padding-left:.3em;margin-top:10px}
+.tl .d{font-size:16px;font-weight:400;margin-top:6px}
+.vl{font-size:13px;font-weight:500;letter-spacing:.28em;padding-left:.28em}
+.vl b{display:block;font-family:'Cormorant Garamond',serif;font-size:54px;font-weight:600;letter-spacing:0;margin:0 0 .6rem -4px;line-height:1;text-transform:none}
+#arc{margin-bottom:2.4rem}
+.fam{display:grid;grid-template-columns:1fr 1fr;column-gap:8px;margin:0 -.9rem}
+.fam .par{margin:0}
+.fam .par span{font-size:clamp(13px,4.3vw,21px);letter-spacing:0;line-height:1.9;white-space:nowrap}
+.fam .par .and{font-size:24px;line-height:1.2}
+.fam .sd{grid-column:1/-1;margin:1.3rem 0 1.1rem}
 </style>
 </head>
 <body>
@@ -271,7 +285,7 @@ footer img{width:140px;padding:8px;border-radius:50%;background:radial-gradient(
     <p class="sub rv">Victoria &amp; Raphaël<br>se diront « oui »</p>
     <div class="sd rv"><i></i><b></b><i></i></div>
     <div class="vc rv">
-      <span class="vl">À 15h30 · Mairie</span>
+      <span class="vl"><b>15h30</b>Mairie</span>
       <p class="vn">Mairie du Raincy</p>
       <p class="va">121 avenue de la Résistance<br>93340 Le Raincy</p>
       <div class="ab">
@@ -299,12 +313,15 @@ footer img{width:140px;padding:8px;border-radius:50%;background:radial-gradient(
     <span class="eb rv">— La Houppa —</span>
     <div class="sd rv"><i></i><b></b><i></i></div>
     <svg class="arc rv" id="arc" viewBox="0 0 360 122" role="img" aria-label="קול ששון וקול שמחה, קול חתן וקול כלה"></svg>
-    <p class="vt rv">La voix de la joie et l'allégresse<br>La voix du fiancé et de la fiancée</p>
     <div class="rv">
       <p class="fi-t">Avec la grâce de Hachem,</p>
-      <div class="par"><span>Laurence Esther Lemarié</span><span class="and">&amp;</span><span>Bruno Haïm Bellaiche</span><span style="margin-top:.7rem">Sonia Bellaiche</span><span>Yannick Lemarié</span></div>
-      <div class="sd" style="margin:1.4rem 0 1.2rem"><i></i><b></b><i></i></div>
-      <div class="par" style="margin-top:0"><span>Gad &amp; Florence Alloun</span><span style="margin-top:.7rem">Alice Alloun</span><span>Robert &amp; Gisèle Lasry</span></div>
+      <div class="fam">
+        <div class="par"><span>Laurence Esther Lemarié</span><span class="and">&amp;</span><span>Bruno Haïm Bellaiche</span></div>
+        <div class="par"><span>Gad Alloun</span><span class="and">&amp;</span><span>Florence Alloun</span></div>
+        <div class="sd"><i></i><b></b><i></i></div>
+        <div class="par"><span>Sonia Bellaiche</span><span>Yannick Lemarié</span></div>
+        <div class="par"><span>Alice Alloun</span><span>Robert &amp; Gisèle Lasry</span></div>
+      </div>
     </div>
     <p class="joy rv">remercient Hachem de vous convier<br>au mariage de leurs enfants et petits-enfants</p>
     <div class="sd rv"><i></i><b></b><i></i></div>
@@ -326,7 +343,7 @@ footer img{width:140px;padding:8px;border-radius:50%;background:radial-gradient(
     <div class="tl rv">
       <span class="t">17h</span><span class="e">Houppa</span><span class="d">Cérémonie religieuse</span>
       <span class="c"></span>
-      <span class="t">✦</span><span class="e">Soirée</span><span class="d">À la suite de la cérémonie</span>
+      <span class="t et">✦</span><span class="e">Soirée</span><span class="d">À la suite de la cérémonie</span>
     </div>
     <div class="vc rv">
       <span class="vl">Salle de réception</span>
